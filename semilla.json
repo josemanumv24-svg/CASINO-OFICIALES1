@@ -1,0 +1,970 @@
+[
+ [
+  "consumos/C-261221-154819-NPX",
+  {
+   "mes": "2026-12",
+   "area": "cantina",
+   "fecha": "2026-12-21",
+   "hora": "15:48",
+   "ts": 1797878899509,
+   "rut": "demo-22222222",
+   "por": "demo-22222222",
+   "folio": "C-261221-154819-NPX",
+   "items": [
+    {
+     "codigo": "agua-mineral-con-gas-1-6-l",
+     "nombre": "Agua mineral con gas 1,6 L",
+     "unidad": "un",
+     "cant": 2,
+     "precio": 840,
+     "sub": 1680,
+     "capas": [
+      {
+       "cant": 2,
+       "costo": 799.83,
+       "fac": "10234",
+       "mes": "2026-12",
+       "precio": 840
+      }
+     ]
+    }
+   ],
+   "total": 1680
+  }
+ ],
+ [
+  "consumos/V-261221-154819-ONK",
+  {
+   "mes": "2026-12",
+   "area": "vale",
+   "fecha": "2026-12-21",
+   "hora": "15:48",
+   "ts": 1797878899522,
+   "rut": "demo-22222222",
+   "por": "demo-22222222",
+   "folio": "V-261221-154819-ONK",
+   "items": [
+    {
+     "codigo": "barra-de-cereal-25-g",
+     "nombre": "Barra de cereal 25 g",
+     "unidad": "un",
+     "cant": 1,
+     "precio": 325,
+     "sub": 325,
+     "capas": [
+      {
+       "cant": 1,
+       "costo": 309.4,
+       "fac": "58871",
+       "mes": "2026-12",
+       "precio": 325
+      }
+     ]
+    }
+   ],
+   "total": 325
+  }
+ ],
+ [
+  "facturas/F-99999991-k-10234",
+  {
+   "mes": "2026-12",
+   "fecha": "2026-12-02",
+   "numero": "10234",
+   "rutProv": "99999991-K",
+   "proveedor": "DISTRIBUIDORA DE BEBIDAS EL LOA LTDA.",
+   "oc": "101-2026",
+   "totalDoc": 273681,
+   "lineas": [
+    {
+     "codigo": "bebida-coca-cola-1-5-l",
+     "nombre": "Bebida Coca-Cola 1,5 L",
+     "unidad": "un",
+     "cant": 24,
+     "neto": 25200,
+     "ila": 18,
+     "ilaM": 4536,
+     "ivaM": 4788,
+     "total": 34524
+    },
+    {
+     "codigo": "bebida-coca-cola-zero-1-5-l",
+     "nombre": "Bebida Coca-Cola Zero 1,5 L",
+     "unidad": "un",
+     "cant": 12,
+     "neto": 12600,
+     "ila": 10,
+     "ilaM": 1260,
+     "ivaM": 2394,
+     "total": 16254
+    },
+    {
+     "codigo": "agua-mineral-con-gas-1-6-l",
+     "nombre": "Agua mineral con gas 1,6 L",
+     "unidad": "un",
+     "cant": 12,
+     "neto": 7440,
+     "ila": 10,
+     "ilaM": 744,
+     "ivaM": 1414,
+     "total": 9598
+    },
+    {
+     "codigo": "cerveza-cristal-lata-470-cc",
+     "nombre": "Cerveza Cristal lata 470 cc",
+     "unidad": "un",
+     "cant": 48,
+     "neto": 28320,
+     "ila": 20.5,
+     "ilaM": 5806,
+     "ivaM": 5381,
+     "total": 39507
+    },
+    {
+     "codigo": "cerveza-kunstmann-torobayo-330-cc",
+     "nombre": "Cerveza Kunstmann Torobayo 330 cc",
+     "unidad": "un",
+     "cant": 24,
+     "neto": 24480,
+     "ila": 20.5,
+     "ilaM": 5018,
+     "ivaM": 4651,
+     "total": 34149
+    },
+    {
+     "codigo": "vino-casillero-del-diablo-cabernet-750-cc",
+     "nombre": "Vino Casillero del Diablo Cabernet 750 cc",
+     "unidad": "un",
+     "cant": 6,
+     "neto": 23400,
+     "ila": 20.5,
+     "ilaM": 4797,
+     "ivaM": 4446,
+     "total": 32643
+    },
+    {
+     "codigo": "pisco-mistral-35-750-cc",
+     "nombre": "Pisco Mistral 35° 750 cc",
+     "unidad": "un",
+     "cant": 6,
+     "neto": 35400,
+     "ila": 31.5,
+     "ilaM": 11151,
+     "ivaM": 6726,
+     "total": 53277
+    },
+    {
+     "codigo": "whisky-johnnie-walker-red-label-750-cc",
+     "nombre": "Whisky Johnnie Walker Red Label 750 cc",
+     "unidad": "un",
+     "cant": 3,
+     "neto": 35700,
+     "ila": 31.5,
+     "ilaM": 11246,
+     "ivaM": 6783,
+     "total": 53729
+    }
+   ],
+   "neto": 192540,
+   "ila": 44558,
+   "iva": 36583,
+   "total": 273681,
+   "ts": 1797878870307,
+   "por": "demo-11111111"
+  }
+ ],
+ [
+  "facturas/F-99999992-8-58871",
+  {
+   "mes": "2026-12",
+   "fecha": "2026-12-03",
+   "numero": "58871",
+   "rutProv": "99999992-8",
+   "proveedor": "COMERCIAL MAYORISTA ANTOFAGASTA SPA",
+   "oc": "102-2026",
+   "totalDoc": 109707,
+   "lineas": [
+    {
+     "codigo": "yogur-batido-frutilla-165-g",
+     "nombre": "Yogur batido frutilla 165 g",
+     "unidad": "un",
+     "cant": 48,
+     "neto": 13920,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 2645,
+     "total": 16565
+    },
+    {
+     "codigo": "galletas-triton-vainilla-126-g",
+     "nombre": "Galletas Tritón vainilla 126 g",
+     "unidad": "un",
+     "cant": 36,
+     "neto": 19440,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 3694,
+     "total": 23134
+    },
+    {
+     "codigo": "galletas-criollitas-100-g",
+     "nombre": "Galletas Criollitas 100 g",
+     "unidad": "un",
+     "cant": 24,
+     "neto": 11520,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 2189,
+     "total": 13709
+    },
+    {
+     "codigo": "helado-paleta-chocolate",
+     "nombre": "Helado paleta chocolate",
+     "unidad": "un",
+     "cant": 30,
+     "neto": 15600,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 2964,
+     "total": 18564
+    },
+    {
+     "codigo": "barra-de-cereal-25-g",
+     "nombre": "Barra de cereal 25 g",
+     "unidad": "un",
+     "cant": 40,
+     "neto": 10400,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 1976,
+     "total": 12376
+    },
+    {
+     "codigo": "leche-chocolatada-200-ml",
+     "nombre": "Leche chocolatada 200 ml",
+     "unidad": "un",
+     "cant": 36,
+     "neto": 11880,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 2257,
+     "total": 14137
+    },
+    {
+     "codigo": "nectar-durazno-200-ml",
+     "nombre": "Néctar durazno 200 ml",
+     "unidad": "un",
+     "cant": 30,
+     "neto": 8700,
+     "ila": 10,
+     "ilaM": 870,
+     "ivaM": 1653,
+     "total": 11223
+    }
+   ],
+   "neto": 91460,
+   "ila": 870,
+   "iva": 17378,
+   "total": 109708,
+   "ts": 1797878873599,
+   "por": "demo-11111111"
+  }
+ ],
+ [
+  "facturas/F-99999993-6-4417",
+  {
+   "mes": "2026-12",
+   "fecha": "2026-12-04",
+   "numero": "4417",
+   "rutProv": "99999993-6",
+   "proveedor": "CARNES Y ABARROTES SAN PEDRO LTDA.",
+   "oc": "103-2026",
+   "totalDoc": 382906,
+   "lineas": [
+    {
+     "codigo": "lomo-liso",
+     "nombre": "Lomo liso",
+     "unidad": "kg",
+     "cant": 10,
+     "neto": 119000,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 22610,
+     "total": 141610
+    },
+    {
+     "codigo": "posta-negra",
+     "nombre": "Posta negra",
+     "unidad": "kg",
+     "cant": 8,
+     "neto": 68000,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 12920,
+     "total": 80920
+    },
+    {
+     "codigo": "pollo-trutro-entero",
+     "nombre": "Pollo trutro entero",
+     "unidad": "kg",
+     "cant": 15,
+     "neto": 43500,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 8265,
+     "total": 51765
+    },
+    {
+     "codigo": "arroz-grado-1",
+     "nombre": "Arroz grado 1",
+     "unidad": "kg",
+     "cant": 10,
+     "neto": 11500,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 2185,
+     "total": 13685
+    },
+    {
+     "codigo": "papa",
+     "nombre": "Papa",
+     "unidad": "kg",
+     "cant": 25,
+     "neto": 17250,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 3278,
+     "total": 20528
+    },
+    {
+     "codigo": "cebolla",
+     "nombre": "Cebolla",
+     "unidad": "kg",
+     "cant": 10,
+     "neto": 7500,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 1425,
+     "total": 8925
+    },
+    {
+     "codigo": "tomate",
+     "nombre": "Tomate",
+     "unidad": "kg",
+     "cant": 10,
+     "neto": 11000,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 2090,
+     "total": 13090
+    },
+    {
+     "codigo": "lechuga",
+     "nombre": "Lechuga",
+     "unidad": "un",
+     "cant": 12,
+     "neto": 7800,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 1482,
+     "total": 9282
+    },
+    {
+     "codigo": "aceite-maravilla-1-l",
+     "nombre": "Aceite maravilla 1 L",
+     "unidad": "un",
+     "cant": 6,
+     "neto": 11940,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 2269,
+     "total": 14209
+    },
+    {
+     "codigo": "fideos-spaghetti-400-g",
+     "nombre": "Fideos spaghetti 400 g",
+     "unidad": "un",
+     "cant": 12,
+     "neto": 8280,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 1573,
+     "total": 9853
+    },
+    {
+     "codigo": "pan-amasado",
+     "nombre": "Pan amasado",
+     "unidad": "kg",
+     "cant": 10,
+     "neto": 16000,
+     "ila": 0,
+     "ilaM": 0,
+     "ivaM": 3040,
+     "total": 19040
+    }
+   ],
+   "neto": 321770,
+   "ila": 0,
+   "iva": 61137,
+   "total": 382907,
+   "ts": 1797878876995,
+   "por": "demo-11111111"
+  }
+ ],
+ [
+  "productos/aceite-maravilla-1-l",
+  {
+   "nombre": "Aceite maravilla 1 L",
+   "unidad": "un",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 1990,
+    "ilaU": 0,
+    "ivaU": 378.1666666666667,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/agua-mineral-con-gas-1-6-l",
+  {
+   "nombre": "Agua mineral con gas 1,6 L",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 10,
+   "activo": true,
+   "ultimo": {
+    "neto": 620,
+    "ilaU": 62,
+    "ivaU": 117.83333333333333,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/arroz-grado-1",
+  {
+   "nombre": "Arroz grado 1",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 1150,
+    "ilaU": 0,
+    "ivaU": 218.5,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/barra-de-cereal-25-g",
+  {
+   "nombre": "Barra de cereal 25 g",
+   "unidad": "un",
+   "area": "vale",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 260,
+    "ilaU": 0,
+    "ivaU": 49.4,
+    "fecha": "2026-12-03"
+   }
+  }
+ ],
+ [
+  "productos/bebida-coca-cola-1-5-l",
+  {
+   "nombre": "Bebida Coca-Cola 1,5 L",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 18,
+   "activo": true,
+   "ultimo": {
+    "neto": 1050,
+    "ilaU": 189,
+    "ivaU": 199.5,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/bebida-coca-cola-zero-1-5-l",
+  {
+   "nombre": "Bebida Coca-Cola Zero 1,5 L",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 10,
+   "activo": true,
+   "ultimo": {
+    "neto": 1050,
+    "ilaU": 105,
+    "ivaU": 199.5,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/cebolla",
+  {
+   "nombre": "Cebolla",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 750,
+    "ilaU": 0,
+    "ivaU": 142.5,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/cerveza-cristal-lata-470-cc",
+  {
+   "nombre": "Cerveza Cristal lata 470 cc",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 20.5,
+   "activo": true,
+   "ultimo": {
+    "neto": 590,
+    "ilaU": 120.95833333333333,
+    "ivaU": 112.10416666666667,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/cerveza-kunstmann-torobayo-330-cc",
+  {
+   "nombre": "Cerveza Kunstmann Torobayo 330 cc",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 20.5,
+   "activo": true,
+   "ultimo": {
+    "neto": 1020,
+    "ilaU": 209.08333333333334,
+    "ivaU": 193.79166666666666,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/fideos-spaghetti-400-g",
+  {
+   "nombre": "Fideos spaghetti 400 g",
+   "unidad": "un",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 690,
+    "ilaU": 0,
+    "ivaU": 131.08333333333334,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/galletas-criollitas-100-g",
+  {
+   "nombre": "Galletas Criollitas 100 g",
+   "unidad": "un",
+   "area": "vale",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 480,
+    "ilaU": 0,
+    "ivaU": 91.20833333333333,
+    "fecha": "2026-12-03"
+   }
+  }
+ ],
+ [
+  "productos/galletas-triton-vainilla-126-g",
+  {
+   "nombre": "Galletas Tritón vainilla 126 g",
+   "unidad": "un",
+   "area": "vale",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 540,
+    "ilaU": 0,
+    "ivaU": 102.61111111111111,
+    "fecha": "2026-12-03"
+   }
+  }
+ ],
+ [
+  "productos/helado-paleta-chocolate",
+  {
+   "nombre": "Helado paleta chocolate",
+   "unidad": "un",
+   "area": "vale",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 520,
+    "ilaU": 0,
+    "ivaU": 98.8,
+    "fecha": "2026-12-03"
+   }
+  }
+ ],
+ [
+  "productos/leche-chocolatada-200-ml",
+  {
+   "nombre": "Leche chocolatada 200 ml",
+   "unidad": "un",
+   "area": "vale",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 330,
+    "ilaU": 0,
+    "ivaU": 62.69444444444444,
+    "fecha": "2026-12-03"
+   }
+  }
+ ],
+ [
+  "productos/lechuga",
+  {
+   "nombre": "Lechuga",
+   "unidad": "un",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 650,
+    "ilaU": 0,
+    "ivaU": 123.5,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/lomo-liso",
+  {
+   "nombre": "Lomo liso",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 11900,
+    "ilaU": 0,
+    "ivaU": 2261,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/nectar-durazno-200-ml",
+  {
+   "nombre": "Néctar durazno 200 ml",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 10,
+   "activo": true,
+   "ultimo": {
+    "neto": 290,
+    "ilaU": 29,
+    "ivaU": 55.1,
+    "fecha": "2026-12-03"
+   }
+  }
+ ],
+ [
+  "productos/pan-amasado",
+  {
+   "nombre": "Pan amasado",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 1600,
+    "ilaU": 0,
+    "ivaU": 304,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/papa",
+  {
+   "nombre": "Papa",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 690,
+    "ilaU": 0,
+    "ivaU": 131.12,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/pisco-mistral-35-750-cc",
+  {
+   "nombre": "Pisco Mistral 35° 750 cc",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 31.5,
+   "activo": true,
+   "ultimo": {
+    "neto": 5900,
+    "ilaU": 1858.5,
+    "ivaU": 1121,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/pollo-trutro-entero",
+  {
+   "nombre": "Pollo trutro entero",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 2900,
+    "ilaU": 0,
+    "ivaU": 551,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/posta-negra",
+  {
+   "nombre": "Posta negra",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 8500,
+    "ilaU": 0,
+    "ivaU": 1615,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/tomate",
+  {
+   "nombre": "Tomate",
+   "unidad": "kg",
+   "area": "viveres",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 1100,
+    "ilaU": 0,
+    "ivaU": 209,
+    "fecha": "2026-12-04"
+   }
+  }
+ ],
+ [
+  "productos/vino-casillero-del-diablo-cabernet-750-cc",
+  {
+   "nombre": "Vino Casillero del Diablo Cabernet 750 cc",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 20.5,
+   "activo": true,
+   "ultimo": {
+    "neto": 3900,
+    "ilaU": 799.5,
+    "ivaU": 741,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/whisky-johnnie-walker-red-label-750-cc",
+  {
+   "nombre": "Whisky Johnnie Walker Red Label 750 cc",
+   "unidad": "un",
+   "area": "cantina",
+   "ila": 31.5,
+   "activo": true,
+   "ultimo": {
+    "neto": 11900,
+    "ilaU": 3748.6666666666665,
+    "ivaU": 2261,
+    "fecha": "2026-12-02"
+   }
+  }
+ ],
+ [
+  "productos/yogur-batido-frutilla-165-g",
+  {
+   "nombre": "Yogur batido frutilla 165 g",
+   "unidad": "un",
+   "area": "vale",
+   "ila": 0,
+   "activo": true,
+   "ultimo": {
+    "neto": 290,
+    "ilaU": 0,
+    "ivaU": 55.104166666666664,
+    "fecha": "2026-12-03"
+   }
+  }
+ ],
+ [
+  "prorratas/P-261221-154803-KJ6",
+  {
+   "mes": "2026-12",
+   "folio": "P-261221-154803-KJ6",
+   "fecha": "2026-12-21",
+   "desc": "Asado de camaradería",
+   "items": [
+    {
+     "codigo": "pisco-mistral-35-750-cc",
+     "nombre": "Pisco Mistral 35° 750 cc",
+     "unidad": "un",
+     "cant": 1,
+     "precio": 9323,
+     "sub": 9323,
+     "capas": [
+      {
+       "cant": 1,
+       "costo": 8879.5,
+       "fac": "10234",
+       "mes": "2026-12",
+       "precio": 9323
+      }
+     ]
+    },
+    {
+     "codigo": "lomo-liso",
+     "nombre": "Lomo liso",
+     "unidad": "kg",
+     "cant": 2,
+     "precio": 14869,
+     "sub": 29738,
+     "capas": [
+      {
+       "cant": 2,
+       "costo": 14161,
+       "fac": "4417",
+       "mes": "2026-12",
+       "precio": 14869
+      }
+     ]
+    },
+    {
+     "codigo": "bebida-coca-cola-1-5-l",
+     "nombre": "Bebida Coca-Cola 1,5 L",
+     "unidad": "un",
+     "cant": 2,
+     "precio": 1510,
+     "sub": 3020,
+     "capas": [
+      {
+       "cant": 2,
+       "costo": 1438.5,
+       "fac": "10234",
+       "mes": "2026-12",
+       "precio": 1510
+      }
+     ]
+    }
+   ],
+   "participantes": [
+    "demo-11111111",
+    "demo-22222222",
+    "demo-33333333",
+    "ofi-demo-01",
+    "ofi-demo-02",
+    "ofi-demo-03"
+   ],
+   "n": 6,
+   "total": 42081,
+   "cuota": 7014,
+   "ts": 1797878883179,
+   "por": "demo-11111111"
+  }
+ ],
+ [
+  "raciones/R-261221-154812-9M9",
+  {
+   "mes": "2026-12",
+   "folio": "R-261221-154812-9M9",
+   "fecha": "2026-12-21",
+   "servicio": "Cena",
+   "feriado": false,
+   "menu": "Pollo arvejado con arroz, ensalada y postre",
+   "viveres": [
+    {
+     "codigo": "pollo-trutro-entero",
+     "nombre": "Pollo trutro entero",
+     "unidad": "kg",
+     "cant": 3,
+     "costo": 3451,
+     "sub": 10353,
+     "capas": [
+      {
+       "cant": 3,
+       "costo": 3451,
+       "fac": "4417",
+       "mes": "2026-12",
+       "precio": 3451
+      }
+     ]
+    },
+    {
+     "codigo": "arroz-grado-1",
+     "nombre": "Arroz grado 1",
+     "unidad": "kg",
+     "cant": 1,
+     "costo": 1369,
+     "sub": 1369,
+     "capas": [
+      {
+       "cant": 1,
+       "costo": 1368.5,
+       "fac": "4417",
+       "mes": "2026-12",
+       "precio": 1368.5
+      }
+     ]
+    }
+   ],
+   "otros": [],
+   "comensales": [
+    "demo-11111111",
+    "demo-22222222",
+    "demo-33333333",
+    "ofi-demo-01",
+    "ofi-demo-02",
+    "ofi-demo-03",
+    "ofi-demo-04",
+    "ofi-demo-05"
+   ],
+   "n": 8,
+   "costoViv": 11722,
+   "costoOtros": 0,
+   "costoTotal": 11722,
+   "valorPlato": 1465,
+   "ts": 1797878892926,
+   "por": "demo-33333333"
+  }
+ ]
+]
