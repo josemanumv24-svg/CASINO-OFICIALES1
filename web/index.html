@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Casino de Oficiales</title><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#16181d"><link rel="icon" href="iconos/icono-192.png"><link rel="apple-touch-icon" href="iconos/icono-180.png"><meta name="description" content="Demostración de la aplicación del Casino de Oficiales: cantina, rancho al vale, aporcionamiento, prorratas, existencias FIFO y descuentos.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: sobrio y exacto, como un libro contable que se usa en el mesón
    IDEA: la libreta de vales y el kárdex del casino: cada peso con su respaldo
@@ -71,6 +71,45 @@ tr.anul td{opacity:.5;text-decoration:line-through}
 .dlgbar{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-bottom:12px;position:sticky;top:0;background:var(--pan);padding:4px 0 10px;border-bottom:1px solid var(--line);z-index:1}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#111214;color:#fff;padding:12px 18px;border-radius:10px;z-index:10;max-width:92vw}
 .paper{background:#fff;color:#111;border-radius:6px;padding:4px}
+
+/* tema BRIMOT: ocre de la insignia, grafito y acero; líneas finas y grilla técnica */
+:root{--bg:light-dark(#eceef1,#0f1216);--pan:light-dark(#fff,#171b21);--ink:light-dark(#171a1f,#e8eaed);--mut:light-dark(#5b626c,#9aa3ad);--line:light-dark(#d5d9de,#2a3038);--soft:light-dark(#f4f5f7,#1e232a);--acc:#c08a2a;--acc2:light-dark(#8a5e12,#e2b04f);--ox:#2f4a5e;--gra:#1b1f25;--grid:light-dark(rgba(23,26,31,.045),rgba(232,234,237,.035));--sh:0 1px 0 rgba(20,24,30,.04);--r:8px}
+body{font-family:'Barlow',system-ui,sans-serif;font-size:16.5px;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:32px 32px}
+h1,h2,h3,.brand b,.kpi b,.cart b,.prod .pr,.sum .t{font-family:'Barlow Semi Condensed','Barlow',system-ui,sans-serif;letter-spacing:0}
+h2{font-weight:700;font-size:clamp(28px,3.4vw,38px)}h3{font-weight:700;font-size:19px}
+.top{background:var(--gra);border-bottom:0}
+.top::before{background:var(--gra)}
+.top::after{height:2px;background:var(--acc)}
+.top.ran::before{background:var(--ox)}
+.brand .seal{width:46px;height:50px;border:0;border-radius:0;object-fit:contain;background:none;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.brand b{font-size:22px;font-weight:700}.brand span{color:#b7bdc6}
+.mes input{border-radius:6px;background:#262b33;border-color:#3a414b}
+.tabs{background:var(--pan);box-shadow:none;gap:2px;padding:0 max(4vw,16px)}
+.tabs a{border-radius:0;min-height:48px;padding:0 14px;border-bottom:2px solid transparent;color:var(--mut)}
+.tabs a.on{background:none;color:var(--ink);border-bottom-color:var(--acc)}.tabs a:hover:not(.on){background:none;color:var(--ink);border-bottom-color:var(--line)}
+.card{border-radius:var(--r);box-shadow:var(--sh)}
+.btn{border-radius:6px;transition:background-color .12s,border-color .12s}.btn:hover:not(:disabled){transform:none;box-shadow:none;border-color:var(--acc)}
+.btn.pri{background:var(--acc);border-color:var(--acc);color:#14110a}.btn.pri:hover:not(:disabled){background:#d39a33}
+input,select,textarea{border-radius:6px;background:var(--pan)}
+.kpi div{border-radius:var(--r);box-shadow:none;border-top:1px solid var(--line);border-left:3px solid var(--c,var(--acc))}
+.kpi .big{background:var(--gra);border-color:var(--gra);border-left-color:var(--acc)}
+.prod{border-radius:var(--r);box-shadow:none;transition:border-color .12s}.prod:hover{transform:none;box-shadow:none;border-color:#b9bfc7}.prod.sel{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
+.ph .badge{border-radius:4px;background:rgba(27,31,37,.85)}.ph .qty{border-radius:4px;color:#14110a}
+.step button{border-radius:6px}.prod .pr{font-weight:700;font-size:24px}
+.cart{border-radius:var(--r);background:var(--gra);border-color:#323843;border-top:2px solid var(--acc)}
+.pill{border-radius:4px}.note{border-radius:4px}.sum{border-radius:6px;border:1px solid var(--line)}
+.docs button{border-radius:var(--r);border-left:3px solid var(--line)}.docs button:hover{border-color:var(--line);border-left-color:var(--acc)}
+.seg{border-radius:8px}.seg .btn{border-radius:5px}.dlg{border-radius:var(--r)}.toast{border-radius:6px;border-left:3px solid var(--acc)}
+.login{max-width:1000px;border-radius:var(--r);grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.login .lph{position:relative;min-height:460px;background:#121418;padding:0;isolation:isolate;overflow:hidden}.login .lph{container-type:inline-size}.login .lph::after{content:'';position:absolute;inset:0;background:var(--hero) center/contain no-repeat;-webkit-mask-image:linear-gradient(transparent calc(50% - 50cqw),#000 calc(50% - 50cqw + 70px),#000 calc(50% + 50cqw - 70px),transparent calc(50% + 50cqw));mask-image:linear-gradient(transparent calc(50% - 50cqw),#000 calc(50% - 50cqw + 70px),#000 calc(50% + 50cqw - 70px),transparent calc(50% + 50cqw))}.login .lph::before{content:'';position:absolute;inset:-30px;z-index:-1;background:linear-gradient(rgba(14,16,19,.55),rgba(14,16,19,.55)),var(--hero) center/cover;filter:blur(18px)}.login .lph i{z-index:2}
+.login .lph i{position:absolute;width:26px;height:26px;border:0 solid var(--acc)}
+.login .lph .c1{top:16px;left:16px;border-top-width:2px;border-left-width:2px}.login .lph .c2{top:16px;right:16px;border-top-width:2px;border-right-width:2px}
+.login .lph .c3{bottom:16px;left:16px;border-bottom-width:2px;border-left-width:2px}.login .lph .c4{bottom:16px;right:16px;border-bottom-width:2px;border-right-width:2px}
+.login .lf h2{font-size:clamp(30px,3.6vw,42px);margin:0}.lsub{margin:.4em 0 0;max-width:36ch}
+@media(max-width:720px){.login{grid-template-columns:1fr;margin:2vh auto}.login .lph{min-height:0;aspect-ratio:16/11}}
+.noimg{background:linear-gradient(90deg,var(--g)) top/100% 4px no-repeat,linear-gradient(var(--grid) 1px,transparent 1px) 0 0/16px 16px,linear-gradient(90deg,var(--grid) 1px,transparent 1px) 0 0/16px 16px,var(--soft);color:var(--mut)}
+.noimg .nm{font-family:'Barlow Semi Condensed','Barlow',sans-serif;font-weight:600;font-size:20px;color:var(--ink);opacity:.55}.noimg small{color:var(--mut);opacity:1}
+.noimg.thumb{background:var(--soft);color:var(--mut);border:1px solid var(--line);border-radius:6px}
 /* documento imprimible: también se incrusta en el archivo descargado */
 .doc{font:13px/1.4 Geist,Arial,sans-serif;color:#111;background:#fff;padding:18px}.doc h1{font-size:20px;margin:0}.doc h2{font-size:16px;margin:18px 0 6px}
 .doc .dh{display:flex;justify-content:space-between;gap:16px;border-bottom:2px solid #111;padding-bottom:8px;margin-bottom:12px;flex-wrap:wrap}.doc .dt{text-align:right}
@@ -126,18 +165,19 @@ if('serviceWorker' in navigator&&location.protocol==='https:')window.addEventLis
 })();
 </script>
 <style>
-#demo-barra.real{background:#f1ede4;padding:5px 14px}#demo-barra{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:7px 14px;background:#e8c46d;color:#16181d;font:600 13px/1.3 system-ui,sans-serif}
-.demo-tag{background:#16181d;color:#e8c46d;border-radius:6px;padding:2px 7px;font-weight:800;letter-spacing:.06em}
+#demo-barra.real{background:#f1ede4;padding:5px 14px}#demo-barra{position:sticky;top:0;z-index:30;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:7px 14px;background:#d9ab52;color:#16181d;font:600 13.5px/1.3 'Barlow',system-ui,sans-serif}
+.demo-tag{background:#1b1f25;color:#e2b04f;border-radius:4px;padding:2px 7px;font-weight:800;letter-spacing:.06em}
 .demo-txt{flex:1 1 200px}.demo-acc{display:flex;flex-wrap:wrap;gap:6px}
-.demo-btn{display:inline-block;border:0;border-radius:999px;padding:6px 12px;background:#16181d;color:#fff;font:600 13px system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.demo-btn{display:inline-block;border:0;border-radius:5px;padding:6px 12px;background:#1b1f25;color:#fff;font:600 13.5px 'Barlow',system-ui,sans-serif;cursor:pointer;text-decoration:none}
 .demo-btn.wsp{background:#1f8f4e}.demo-btn.sec{background:transparent;color:#16181d;box-shadow:inset 0 0 0 1.5px #16181d}
 .demo-modal{position:fixed;inset:0;z-index:40;background:rgba(10,11,14,.55);display:grid;place-items:center;padding:16px}
-.demo-caja{background:#fff;color:#16181d;border-radius:16px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:22px;font:15px/1.5 system-ui,sans-serif}
+.demo-caja{background:#fff;color:#16181d;border-radius:8px;max-width:560px;width:100%;max-height:90vh;overflow:auto;padding:22px;font:15px/1.5 system-ui,sans-serif}
 .demo-caja h3{margin:0 0 10px;font-size:20px}.demo-caja li{margin:6px 0}.demo-nota{color:#555;font-size:13px}.demo-caja .demo-btn{color:#fff}
 #demo-cuentas{margin-top:16px;padding-top:14px;border-top:1px dashed rgba(0,0,0,.18);display:grid;gap:8px}
 #demo-cuentas p{margin:0 0 4px;font-size:14px}
-.demo-cta{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;border:1.5px solid #e2d3a8;background:#fffaf0;border-radius:12px;padding:10px 14px;font:14px system-ui,sans-serif;cursor:pointer;color:#16181d}
-.demo-cta span{color:#6b5a2b;font-size:13px}.demo-cta:hover{border-color:#b8892b}
+.demo-cta{display:flex;justify-content:space-between;gap:10px;align-items:center;text-align:left;border:1px solid #d5d9de;border-left:3px solid #c08a2a;background:#f4f5f7;border-radius:6px;padding:10px 14px;font:15px 'Barlow',system-ui,sans-serif;cursor:pointer;color:#16181d}
+.demo-cta span{color:#5b626c;font-size:14px;font-variant-numeric:tabular-nums}.demo-cta:hover{background:#fff;border-color:#c08a2a}
+@media(max-width:720px){#demo-barra{position:static;padding:6px 10px;gap:6px}.demo-txt{display:none}.demo-acc{flex-wrap:nowrap;overflow-x:auto;width:100%}.demo-btn{flex:none;padding:5px 10px;font-size:13px}}
 .demo-aviso{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);z-index:50;background:#16181d;color:#fff;padding:12px 18px;border-radius:12px;max-width:92vw;font:14px/1.45 system-ui,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 </style>
 
@@ -315,7 +355,7 @@ function nav(){const r=rol();const it=[['consumir','Cantina y vale'],['cuenta','
  if(r==='admin')it.push(['anombre','Registrar a nombre de'],['facturas','Facturas'],['existencias','Existencias'],['precios','Lista de precios'],['rancho','Rancho'],['prorrata','Prorrata'],['comprobantes','Comprobantes'],['documentos','Descuentos y documentos'],['usuarios','Usuarios'],['config','Configuración']);
  return it}
 function head(){const u=me(),ran=S.view==='rancho';
- return `<header class="top ${ran?'ran':''}"><div class="brand"><div class="seal" aria-hidden="true">CO</div><div><b>${esc(S.config.unidad)}</b><span>${ran?'Plataforma de rancho · aporcionamiento':(u?'Hola, '+esc(uN(S.yo)):'Cantina, rancho y descuentos')}</span></div></div>
+ return `<header class="top ${ran?'ran':''}"><div class="brand"><img class="seal" src="img/escudo.jpg" alt="" width="46" height="50"><div><b>${esc(S.config.unidad)}</b><span>${ran?'Plataforma de rancho · aporcionamiento':(u?'Hola, '+esc(uN(S.yo)):'Cantina, rancho y descuentos')}</span></div></div>
  <div class="tools">${S.inst==='available'?'<button class="btn ghost sm" data-act="instalar">Instalar en el escritorio</button>':''}${u?`<label class="mes">Mes <input type="month" id="mesSel" value="${esc(S.mes)}"></label><span class="who">${esc(ROLES[u.rol]||'')}</span><button class="btn ghost sm" data-act="logout">Salir</button>`:''}</div></header>
  ${u?`<nav class="tabs scroll">${nav().map(([k,t])=>`<a href="#${k}" class="${S.view===k?'on':''}">${t}</a>`).join('')}</nav>`:''}`}
 function view(){
@@ -332,7 +372,7 @@ function vSetup(){const pend=Object.entries(S.usuarios).filter(([,u])=>!u.pin).s
  <label>RUT ${inp('su.rut',{ph:'12345678-9'})}</label>${S.d.su&&S.d.su.id?'':`<label>Grado ${inp('su.grado',{ph:'Tte.'})}</label><label>Nombre y apellido ${inp('su.nombre')}</label>`}
  <label>Clave (mínimo 4 dígitos) ${inp('su.pin',{t:'password',x:'inputmode="numeric" autocomplete="new-password"'})}</label>
  ${S.d.su&&S.d.su.err?`<p class="err">${esc(S.d.su.err)}</p>`:''}<button class="btn pri" data-act="setup">Crear administrador</button></section>`}
-function vLogin(){return `<section class="card login"><div class="lph"><h2>${esc(S.config.unidad)}</h2><p>Cantina, rancho al vale, aporcionamiento y prorratas. Tu consumo y tus comprobantes, en un solo lugar.</p></div><div class="lf"><h2>Ingreso</h2>
+function vLogin(){return `<section class="card login"><div class="lph" role="img" aria-label="Insignia de la Brigada Motorizada N°1 Calama"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i></div><div class="lf"><div><h2>${esc(S.config.unidad)}</h2><p class="mut lsub">Cantina, rancho al vale, aporcionamiento y prorratas. Tu consumo y tus comprobantes en un solo lugar.</p></div>
  <label>RUT ${inp('lg.rut',{ph:'12345678-9',x:'autocomplete="username"'})}</label>
  <label>Clave ${inp('lg.pin',{t:'password',x:'inputmode="numeric" autocomplete="current-password"'})}</label>
  ${S.d.lg.err?`<p class="err">${esc(S.d.lg.err)}</p>`:''}<button class="btn pri" data-act="login">Ingresar</button>
@@ -757,7 +797,7 @@ function subMes(){un.forEach(u=>u());un=[];const D=db();
  const pm=mesPrev(S.mes);S.p={facturas:[],consumos:[],raciones:[],prorratas:[],saldo:null};
  for(const c of ['facturas','consumos','raciones','prorratas'])un.push(D.collection(c).where('mes','==',pm).onSnapshot(s=>{S.p[c]=s.docs.map(d=>({...d.data(),id:d.id}));render()},onErr));
  un.push(D.doc('saldos/'+pm).onSnapshot(s=>{S.p.saldo=s.exists?s.data():null;render()},onErr))}
-(async()=>{document.documentElement.style.setProperty('--hero',"url('img/hero.jpg')");S.view=location.hash.slice(1);render();
+(async()=>{document.documentElement.style.setProperty('--hero',"url('img/insignia.jpg')");S.view=location.hash.slice(1);render();
  const C=window.claude;if(!C||!C.use){S.nodb=true;return render()}
  const [d,u,dl,sm]=await Promise.all(['db','user','downloads','sample'].map(n=>C.use(n).catch(()=>null)));
  if(!d){S.nodb=true;return render()}
